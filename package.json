@@ -1,0 +1,19 @@
+{
+  "name": "fpl-xi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test tests/engine.test.js tests/worker.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "highs": "^1.16.0"
+  },
+  "type": "module",
+  "private": true
+}
